@@ -2,13 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Ishita Rawat, AI product manager. Case studies for Job Application Copilot, Support Desk and AgnaSight, with verified eval data, PRD scorecards and live demos.">
-<meta property="og:title" content="Ishita Rawat · AI Product Manager">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ishita Rawat, AI product manager and software developer. Case studies for Job Application Copilot, Support Desk and AgnaSight, plus engineering work in Python, Java and TypeScript, with verified eval and test data.">
+<meta property="og:title" content="Ishita Rawat · AI Product Manager &amp; Software Developer">
 <meta property="og:description" content="Two multi-agent AI products with PRDs, eval gates and guardrails. 78 eval cases passing, 0 safety failures.">
 <meta property="og:type" content="website">
 <style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
-<title>Ishita Rawat · AI Product Manager</title>
+<title>Ishita Rawat · AI Product Manager &amp; Software Developer</title>
+<meta name="claude:search" content="A one-page portfolio for an AI product manager and software developer. It shows product case studies with PRD targets against measured eval results, then engineering projects with tech stacks, test results and a code-by-language chart. Clean white page with deep teal type, like a personal resume site or developer portfolio.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
@@ -279,7 +280,7 @@ td.num.after { color: var(--accent); font-weight: 600; }
 </style>
 
 <header class="wrap hero">
-  <p class="label">AI Product Manager · Portfolio</p>
+  <p class="label">AI Product Manager · Software Developer</p>
   <h1>Ishita Rawat</h1>
   <p class="lede">I define the problem, write the PRD, and build the thing, with evals and guardrails from day one.</p>
   <div class="hero-meta">
@@ -295,6 +296,8 @@ td.num.after { color: var(--accent); font-weight: 600; }
   </div>
   <p class="provenance">Every number on this page comes from my public GitHub repositories. The evals and tests were re-run from source on 8 Oct 2026, and each figure names the file it comes from.</p>
   <div class="links">
+    <a href="#copilot">Product work</a>
+    <a href="#engineering">Engineering work</a>
     <a href="https://github.com/ishitarawatt" target="_blank" rel="noopener">GitHub</a>
     <a href="https://www.linkedin.com/in/ishita-rawat-970190277" target="_blank" rel="noopener">LinkedIn</a>
     <a href="#contact">Contact</a>
@@ -308,6 +311,7 @@ td.num.after { color: var(--accent); font-weight: 600; }
     <a href="#support">Support Desk</a>
     <a href="#footprint">Build data</a>
     <a href="#agnasight">AgnaSight</a>
+    <a href="#engineering">Engineering</a>
     <a href="#earlier">Earlier work</a>
     <a href="#contact">Contact</a>
   </div>
@@ -610,6 +614,170 @@ td.num.after { color: var(--accent); font-weight: 600; }
     </div>
   </article>
 
+  <!-- ENGINEERING -->
+  <style>
+  .eng-intro { display: grid; gap: 16px; }
+  .chips a { font-family: var(--font-mono); font-size: .78rem; padding: 4px 9px; border-radius: 4px; background: var(--surface); border: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+  .chips a:hover { border-color: var(--accent); color: var(--accent); }
+  .groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .groups > div { display: grid; gap: 10px; align-content: start; }
+  </style>
+  <section id="engineering">
+    <div class="sec-head">
+      <p class="label">Software development</p>
+      <h2>Engineering work</h2>
+      <p>Alongside the product work, I write production-style software: typed APIs, relational schemas with migrations, role-based access, tests in CI and Docker builds. The numbers below are counted from my public repositories, and the tests were re-run from source.</p>
+    </div>
+    <div class="eng-intro">
+      <div class="stats">
+        <div class="stat-tile"><b>14,171</b><span>lines of code across 25 public repositories</span></div>
+        <div class="stat-tile"><b>94</b><span>automated tests passing when re-run</span></div>
+        <div class="stat-tile"><b>2</b><span>repositories with CI pipelines on GitHub Actions</span></div>
+        <div class="stat-tile"><b>3</b><span>services with Dockerfiles</span></div>
+      </div>
+      <div class="chart">
+        <h4>Code by language</h4>
+        <p class="sub">Non-blank lines in public repositories. Python, Java and TypeScript carry the backend and app logic; HTML and CSS include the two browser demos.</p>
+        <div class="bars" data-max="8000">
+          <div class="bar-row"><span class="name">HTML</span><div class="track"><div class="fill" data-v="6219" data-tip="HTML: 6,219 lines in 11 repositories"></div></div></div>
+          <div class="bar-row"><span class="name">Python</span><div class="track"><div class="fill" data-v="3511" data-tip="Python: 3,511 lines in 12 repositories"></div></div></div>
+          <div class="bar-row"><span class="name">Java</span><div class="track"><div class="fill" data-v="1683" data-tip="Java: 1,683 lines in 6 repositories"></div></div></div>
+          <div class="bar-row"><span class="name">CSS</span><div class="track"><div class="fill" data-v="1291" data-tip="CSS: 1,291 lines in 6 repositories"></div></div></div>
+          <div class="bar-row"><span class="name">TypeScript</span><div class="track"><div class="fill" data-v="969" data-tip="TypeScript: 969 lines in 2 repositories"></div></div></div>
+          <div class="bar-row"><span class="name">JavaScript</span><div class="track"><div class="fill" data-v="261" data-tip="JavaScript: 261 lines in 6 repositories"></div></div></div>
+          <div class="bar-row"><span class="name">SQL</span><div class="track"><div class="fill" data-v="237" data-tip="SQL: 237 lines in 1 repository (Flyway migrations)"></div></div></div>
+        </div>
+        <p class="src">Counted on 13 Dec 2026 from all public repositories. This portfolio page and the duplicate copy of Job Copilot are excluded. Tests: Job Copilot 69 and Support Desk 16 (re-run 8 Oct 2026), SEC Filings Analyst 9 (re-run 13 Dec 2026).</p>
+      </div>
+    </div>
+  </section>
+
+  <article class="case" id="sec-analyst">
+    <div class="case-head">
+      <p class="label">Engineering 01 · AI backend</p>
+      <h2>SEC Filings Analyst</h2>
+      <p class="summary">Ask questions about 10-K and 10-Q filings in plain English and get cited answers whose numbers are checked against SEC XBRL data, never taken from the model's memory.</p>
+      <div class="facts"><span>Python · FastAPI · Pydantic</span><span>BM25 + LSA hybrid search</span><span>Agent with tool use</span><span>Docker · Render</span><span>GitHub Actions CI</span></div>
+      <div class="links">
+        <a href="https://github.com/ishitarawatt/Sec-Analysr" target="_blank" rel="noopener">Repository</a>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3>Architecture</h3>
+      <div class="legend"><span><i class="tag ai">LLM</i> model generates</span><span><i class="tag rule">Code</i> deterministic step</span><span><i class="tag human">Human</i> user decides</span></div>
+      <ol class="flow">
+        <li><span class="tag rule">Code</span><div><b>Ingestion</b>Rate-limited, cached EDGAR client. Filings are split by section (Item 1A, 7, 8) and tables are kept whole.</div></li>
+        <li><span class="tag rule">Code</span><div><b>Hybrid retrieval</b>BM25 and TF-IDF/LSA vectors merged with reciprocal-rank fusion, then reranked, with filters by company, form and year.</div></li>
+        <li><span class="tag ai">LLM</span><div><b>Agent</b>A tool-use loop with a step budget over three tools: filing search, XBRL lookup for official figures, and a safe AST calculator so the model never does mental arithmetic.</div></li>
+        <li><span class="tag rule">Code</span><div><b>Verifier</b>Every number in the draft must appear in the tool evidence. One automatic repair round, then the answer shows a "numbers verified" badge or the failure.</div></li>
+        <li><span class="tag human">Human</span><div><b>Analyst reviews</b>The answer comes with its citations and the agent's full trace in the web UI.</div></li>
+      </ol>
+    </div>
+
+    <div class="block">
+      <h3>Engineering evidence</h3>
+      <div class="tbl"><table>
+        <thead><tr><th>Item</th><th>Result</th><th>Source</th></tr></thead>
+        <tbody>
+          <tr><td>Unit and API tests</td><td class="num after">9 of 9 passing</td><td>pytest, re-run 13 Dec 2026</td></tr>
+          <tr><td>API endpoints</td><td class="num">4 + web UI</td><td><code>/api/ask</code>, <code>/api/search</code>, <code>/api/xbrl/{ticker}/{metric}</code>, <code>/health</code></td></tr>
+          <tr><td>CI on every push</td><td class="num">tests + Docker build</td><td>.github/workflows/ci.yml</td></tr>
+          <tr><td>Eval gate on main</td><td class="num">fails below 80%</td><td>numeric accuracy on XBRL-derived questions</td></tr>
+          <tr><td>Fine-tuning pipeline</td><td class="num">QLoRA</td><td>held-out ticker split, eval against any OpenAI-compatible endpoint</td></tr>
+          <tr><td>Offline mode</td><td class="num">no LLM key needed</td><td>metric and growth questions answered straight from XBRL</td></tr>
+          <tr><td>Numeric accuracy and hallucination rate</td><td class="num">not recorded yet</td><td><span class="pill open">Next</span></td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </article>
+
+  <article class="case" id="keystone">
+    <div class="case-head">
+      <p class="label">Engineering 02 · Full-stack web app</p>
+      <h2>Keystone work orders</h2>
+      <p class="summary">A field-service platform: customers raise requests, dispatchers assign jobs, technicians log time and parts, and managers close work orders. SLA breaches are flagged automatically.</p>
+      <div class="facts"><span>Java · Spring Boot 3.3</span><span>Spring Security · JWT</span><span>PostgreSQL · Flyway</span><span>React 18 · TypeScript · Vite</span><span>Docker · nginx</span><span>OpenAPI docs</span></div>
+      <div class="links">
+        <a href="https://github.com/ishitarawatt/zidio-project-" target="_blank" rel="noopener">Repository</a>
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="stats">
+        <div class="stat-tile"><b>18</b><span>REST endpoints across 6 controllers</span></div>
+        <div class="stat-tile"><b>8</b><span>JPA entities</span></div>
+        <div class="stat-tile"><b>4</b><span>user roles with method-level access checks</span></div>
+        <div class="stat-tile"><b>8</b><span>frontend pages</span></div>
+      </div>
+      <p class="src">Counted from backend/src/main and frontend/src/pages.</p>
+    </div>
+
+    <div class="block">
+      <h3>What the backend enforces</h3>
+      <ul class="decisions">
+        <li><h4>A real state machine</h4><p>Illegal status changes, like New straight to Completed or anything after Closed, are rejected in the service layer, not only hidden in the UI.</p></li>
+        <li><h4>Role-based access</h4><p>Dispatcher, Manager, Technician and Customer each get their own permissions. Only managers close jobs, and only the assigned technician can start one.</p></li>
+        <li><h4>SLA monitoring</h4><p>A scheduled job runs every 5 minutes and flags breached work orders.</p></li>
+        <li><h4>Schema as migrations</h4><p>Four Flyway migrations with <code>ddl-auto: validate</code>, so the app refuses to start against a database that has drifted from the code.</p></li>
+      </ul>
+    </div>
+
+    <div class="block">
+      <h3>Tests and checks</h3>
+      <div class="tbl"><table>
+        <thead><tr><th>Check</th><th>Result</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td>Frontend type check</td><td class="num after">0 errors</td><td><code>tsc --noEmit</code>, re-run 13 Dec 2026</td></tr>
+          <tr><td>Service unit tests</td><td class="num">12 written</td><td>WorkOrderServiceTest: status transitions, role checks and assignment rules</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </article>
+
+  <section id="more-code">
+    <div class="sec-head">
+      <p class="label">More code</p>
+      <h2>Smaller builds and exercises</h2>
+      <p>Earlier projects, grouped by language. Each links to its repository.</p>
+    </div>
+    <div class="groups">
+      <div>
+        <p class="label">JavaScript · HTML · CSS</p>
+        <div class="chips">
+          <a href="https://github.com/ishitarawatt/Climate-Cast" target="_blank" rel="noopener">Climate-Cast</a>
+          <a href="https://github.com/ishitarawatt/to-do-web" target="_blank" rel="noopener">to-do-web</a>
+          <a href="https://github.com/ishitarawatt/login-registration-system" target="_blank" rel="noopener">login-registration-system</a>
+          <a href="https://github.com/ishitarawatt/responsive-landing" target="_blank" rel="noopener">responsive-landing</a>
+          <a href="https://github.com/ishitarawatt/PORTIFOLIO" target="_blank" rel="noopener">PORTIFOLIO</a>
+        </div>
+      </div>
+      <div>
+        <p class="label">Python</p>
+        <div class="chips">
+          <a href="https://github.com/ishitarawatt/email-automation-system" target="_blank" rel="noopener">email-automation-system</a>
+          <a href="https://github.com/ishitarawatt/web-scraper" target="_blank" rel="noopener">web-scraper</a>
+          <a href="https://github.com/ishitarawatt/folder-organizer" target="_blank" rel="noopener">folder-organizer</a>
+          <a href="https://github.com/ishitarawatt/text-analyzer" target="_blank" rel="noopener">text-analyzer</a>
+          <a href="https://github.com/ishitarawatt/library-management-system" target="_blank" rel="noopener">library-management-system</a>
+          <a href="https://github.com/ishitarawatt/Student-Record-System" target="_blank" rel="noopener">Student-Record-System</a>
+          <a href="https://github.com/ishitarawatt/Empolyee-Database" target="_blank" rel="noopener">Empolyee-Database</a>
+          <a href="https://github.com/ishitarawatt/weather-app" target="_blank" rel="noopener">weather-app</a>
+        </div>
+      </div>
+      <div>
+        <p class="label">Java</p>
+        <div class="chips">
+          <a href="https://github.com/ishitarawatt/student-record" target="_blank" rel="noopener">student-record</a>
+          <a href="https://github.com/ishitarawatt/team-collabration" target="_blank" rel="noopener">team-collabration</a>
+          <a href="https://github.com/ishitarawatt/largest-number" target="_blank" rel="noopener">largest-number</a>
+          <a href="https://github.com/ishitarawatt/function-explanation" target="_blank" rel="noopener">function-explanation</a>
+          <a href="https://github.com/ishitarawatt/debugging-average-calculator" target="_blank" rel="noopener">debugging-average-calculator</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="earlier">
     <div class="sec-head">
       <p class="label">Earlier work</p>
@@ -651,14 +819,14 @@ td.num.after { color: var(--accent); font-weight: 600; }
         <p class="label">Product</p>
         <div class="chips"><span>PRDs</span><span>Eval design</span><span>Guardrails</span><span>Launch planning</span><span>Success metrics</span><span>Figma</span></div>
         <p class="label">Technical</p>
-        <div class="chips"><span>Python</span><span>TypeScript</span><span>React</span><span>Node.js</span><span>MongoDB</span><span>Anthropic SDK</span><span>pytest</span><span>GitHub Actions</span></div>
+        <div class="chips"><span>Python</span><span>TypeScript</span><span>React</span><span>Node.js</span><span>MongoDB</span><span>Anthropic SDK</span><span>pytest</span><span>GitHub Actions</span><span>Java</span><span>Spring Boot</span><span>FastAPI</span><span>PostgreSQL</span><span>SQL</span><span>Docker</span></div>
       </div>
     </div>
   </section>
 
   <section class="contact" id="contact">
     <p class="label">Contact</p>
-    <h2>Looking for APM and AI product roles</h2>
+    <h2>Looking for APM, AI product and software engineering roles</h2>
     <p>I'd like to work where product decisions and the build sit close together, and where getting AI right matters more than shipping it fast.</p>
     <div class="contact-row">
       <span>ishita27rawat@gmail.com</span>
@@ -677,7 +845,7 @@ document.querySelectorAll('.bars').forEach(function (g) {
     f.style.width = (v / max * 100) + '%';
     var lab = document.createElement('span');
     lab.className = 'val';
-    lab.textContent = (g.dataset.max === '25') ? v.toFixed(1) + ' s' : String(v);
+    lab.textContent = (g.dataset.max === '25') ? v.toFixed(1) + ' s' : v.toLocaleString('en-US');
     lab.style.left = (v / max * 100) + '%';
     f.parentNode.appendChild(lab);
   });
