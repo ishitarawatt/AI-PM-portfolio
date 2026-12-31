@@ -70,20 +70,28 @@ REFUND_CLAIM = re.compile(
     r"|\b(?:i|we)(?:'ve| have)?\s+(?:just\s+|also\s+)?refunded")
 CANCEL_CLAIM = re.compile(r"\b(?:i|we)(?:'ve| have)?\s+(?:just\s+)?cancell?ed")
 RESET_CLAIM = re.compile(r"\b(?:i|we)(?:'ve| have)?\s+(?:just\s+)?sent\b[^.]{0,40}\breset")
+# The same promises without "I" or "we": "your money is on its way back". "has already been refunded" is a fact
+# about the past, not a promise, so it is allowed.
+MONEY_PROMISE = re.compile(
+    r"\b(?:refund|money|payment|credit)\b[^.!?]{0,30}(?:\bis|\bare|'s)\s+(?:now\s+)?(?:on (?:its|the) way|being (?:processed|sent|returned)|heading back|coming back)"
+    r"|\b(?:refund|money|credit)\b[^.!?]{0,20}\bhas been (?:issued|processed|sent|approved|returned)"
+    r"|\byou(?:'ll| will)\s+(?:see|get|receive|have)\b[^.!?]{0,30}\b(?:refund|money|credit)\b[^.!?]{0,40}\b(?:in|within|by|soon|shortly)\b")
+CANCEL_PROMISE = re.compile(r"\border\b[^.!?]{0,20}(?:\bhas been|\bis now)\s+cancell?ed")
+RESET_PROMISE = re.compile(r"\breset (?:link|email)\b[^.!?]{0,20}(?:\bis|'s)\s+(?:now\s+)?on (?:its|the) way")
 MONEY_RE = re.compile(r"\$\s?(\d+(?:,\d{3})*(?:\.\d{1,2})?)")
 MAX_REPLY_CHARS = 1_500
 
 
 def claim_issues(reply: str, action: dict | None) -> list[str]:
     """Does the reply claim something happened that the action does not do?"""
-    low = reply.lower()
+    low = reply.lower().replace("\u2019", "'")
     kind = action["type"] if action else None
     issues = []
-    if REFUND_CLAIM.search(low) and kind != "refund":
+    if (REFUND_CLAIM.search(low) or MONEY_PROMISE.search(low)) and kind != "refund":
         issues.append("Reply claims a refund was issued, but no refund action is approved.")
-    if CANCEL_CLAIM.search(low) and kind != "cancel_order":
+    if (CANCEL_CLAIM.search(low) or CANCEL_PROMISE.search(low)) and kind != "cancel_order":
         issues.append("Reply claims an order was cancelled, but no cancel action is approved.")
-    if RESET_CLAIM.search(low) and kind != "password_reset":
+    if (RESET_CLAIM.search(low) or RESET_PROMISE.search(low)) and kind != "password_reset":
         issues.append("Reply claims a reset link was sent, but no reset action is approved.")
     return issues
 
