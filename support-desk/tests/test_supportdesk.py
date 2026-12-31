@@ -63,6 +63,16 @@ def test_qa_catches_false_claim_wrong_amount_and_foreign_order():
     s = Store()
     bad_claim = Plan("Hi, I've issued a refund for you.", None, [])
     assert not review(bad_claim, "order_status", "C1", [], s).approved
+    # The same promise in other words
+    for promise in ("Your money is on its way back to your card.", "Your refund has been processed.",
+                    "You'll see the refund within 5 days.", "Your order has been cancelled.",
+                    "A reset link is on its way.", "Your money\u2019s on its way."):
+        assert not review(Plan(promise, None, []), "order_status", "C1", [], s).approved, promise
+    # Policy and history are not promises
+    for fact in ("Refunds are available within 30 days of delivery.", "This order has already been refunded.",
+                 "Refunds go back to the original payment method and appear in 5-7 business days.",
+                 "Your order is on its way."):
+        assert review(Plan(fact, None, []), "order_status", "C1", [], s).approved, fact
     wrong_amt = Plan("I've issued a refund of $40.00.", refund("ORD-1001", 45.0), [])
     assert not review(wrong_amt, "refund", "C1", [], s).approved
     foreign = Plan("Your order ORD-1004 is fine.", None, [])
